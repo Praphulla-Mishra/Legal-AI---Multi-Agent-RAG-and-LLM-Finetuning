@@ -1,0 +1,27 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables / secrets
+.env
+
+# Generated vector databases (build artifacts)
+chroma_db_acts/
+chroma_db_cases/
+
+# Generated reports / artifacts
+rag_evaluation_report.docx
+
+# Source datasets (large JSON files)
+data/
+
+# Temp / editor files
+tempCodeRunnerFile.py
+
+# Old / backup files
+OLD/
